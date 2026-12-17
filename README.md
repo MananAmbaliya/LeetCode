@@ -110,6 +110,7 @@ leetcode-solutions
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/MananAmbaliya/LeetCode/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3364-minimum-positive-sum-subarray](https://github.com/MananAmbaliya/LeetCode/tree/master/3364-minimum-positive-sum-subarray) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/MananAmabaliya/LeetCode/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
+| [3712-sum-of-elements-with-frequency-divisible-by-k](https://github.com/MananAmbaliya/LeetCode/tree/master/3712-sum-of-elements-with-frequency-divisible-by-k) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/MananAmabaliya/LeetCode/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3731-find-missing-elements](https://github.com/MananAmabaliya/LeetCode/tree/master/3731-find-missing-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/MananAmbaliya/LeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -155,6 +156,7 @@ leetcode-solutions
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/MananAmabaliya/LeetCode/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/MananAmabaliya/LeetCode/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/MananAmabaliya/LeetCode/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
+| [3712-sum-of-elements-with-frequency-divisible-by-k](https://github.com/MananAmbaliya/LeetCode/tree/master/3712-sum-of-elements-with-frequency-divisible-by-k) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/MananAmabaliya/LeetCode/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3731-find-missing-elements](https://github.com/MananAmabaliya/LeetCode/tree/master/3731-find-missing-elements) |
 ## Binary Search
@@ -435,6 +437,7 @@ leetcode-solutions
 | [1748-sum-of-unique-elements](https://github.com/MananAmbaliya/LeetCode/tree/master/1748-sum-of-unique-elements) |
 | [2284-sender-with-largest-word-count](https://github.com/MananAmabaliya/LeetCode/tree/master/2284-sender-with-largest-word-count) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/MananAmabaliya/LeetCode/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
+| [3712-sum-of-elements-with-frequency-divisible-by-k](https://github.com/MananAmbaliya/LeetCode/tree/master/3712-sum-of-elements-with-frequency-divisible-by-k) |
 ## Enumeration
 |  |
 | ------- |
