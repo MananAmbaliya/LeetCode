@@ -116,6 +116,7 @@ leetcode-solutions
 | [3731-find-missing-elements](https://github.com/MananAmabaliya/LeetCode/tree/master/3731-find-missing-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/MananAmbaliya/LeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/MananAmbaliya/LeetCode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3780-maximum-sum-of-three-numbers-divisible-by-three](https://github.com/MananAmbaliya/LeetCode/tree/master/3780-maximum-sum-of-three-numbers-divisible-by-three) |
 | [3875-construct-uniform-parity-array-i](https://github.com/MananAmabaliya/LeetCode/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/MananAmabaliya/LeetCode/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3903-smallest-stable-index-i](https://github.com/MananAmabaliya/LeetCode/tree/master/3903-smallest-stable-index-i) |
@@ -324,6 +325,7 @@ leetcode-solutions
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/MananAmabaliya/LeetCode/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3731-find-missing-elements](https://github.com/MananAmabaliya/LeetCode/tree/master/3731-find-missing-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/MananAmbaliya/LeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3780-maximum-sum-of-three-numbers-divisible-by-three](https://github.com/MananAmbaliya/LeetCode/tree/master/3780-maximum-sum-of-three-numbers-divisible-by-three) |
 ## Stack
 |  |
 | ------- |
@@ -554,6 +556,7 @@ leetcode-solutions
 | [0264-ugly-number-ii](https://github.com/MananAmabaliya/LeetCode/tree/master/0264-ugly-number-ii) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/MananAmabaliya/LeetCode/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/MananAmabaliya/LeetCode/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
+| [3780-maximum-sum-of-three-numbers-divisible-by-three](https://github.com/MananAmbaliya/LeetCode/tree/master/3780-maximum-sum-of-three-numbers-divisible-by-three) |
 ## Greedy
 |  |
 | ------- |
@@ -568,6 +571,7 @@ leetcode-solutions
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/MananAmabaliya/LeetCode/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/MananAmabaliya/LeetCode/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/MananAmbaliya/LeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3780-maximum-sum-of-three-numbers-divisible-by-three](https://github.com/MananAmbaliya/LeetCode/tree/master/3780-maximum-sum-of-three-numbers-divisible-by-three) |
 ## Monotonic Stack
 |  |
 | ------- |
