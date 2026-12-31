@@ -682,4 +682,8 @@ leetcode-solutions
 |  |
 | ------- |
 | [0334-increasing-triplet-subsequence](https://github.com/MananAmbaliya/LeetCode/tree/master/0334-increasing-triplet-subsequence) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/MananAmbaliya/LeetCode/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
