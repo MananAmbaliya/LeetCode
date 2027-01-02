@@ -93,6 +93,7 @@ leetcode-solutions
 | [1672-richest-customer-wealth](https://github.com/MananAmabaliya/LeetCode/tree/master/1672-richest-customer-wealth) |
 | [1732-find-the-highest-altitude](https://github.com/MananAmbaliya/LeetCode/tree/master/1732-find-the-highest-altitude) |
 | [1748-sum-of-unique-elements](https://github.com/MananAmbaliya/LeetCode/tree/master/1748-sum-of-unique-elements) |
+| [1798-maximum-number-of-consecutive-values-you-can-make](https://github.com/MananAmbaliya/LeetCode/tree/master/1798-maximum-number-of-consecutive-values-you-can-make) |
 | [1920-build-array-from-permutation](https://github.com/MananAmabaliya/LeetCode/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/MananAmabaliya/LeetCode/tree/master/1929-concatenation-of-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/MananAmabaliya/LeetCode/tree/master/1979-find-greatest-common-divisor-of-array) |
@@ -321,6 +322,7 @@ leetcode-solutions
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/MananAmabaliya/LeetCode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/MananAmbaliya/LeetCode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/MananAmabaliya/LeetCode/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
+| [1798-maximum-number-of-consecutive-values-you-can-make](https://github.com/MananAmbaliya/LeetCode/tree/master/1798-maximum-number-of-consecutive-values-you-can-make) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/MananAmabaliya/LeetCode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2706-buy-two-chocolates](https://github.com/MananAmabaliya/LeetCode/tree/master/2706-buy-two-chocolates) |
 | [2747-count-zero-request-servers](https://github.com/MananAmbaliya/LeetCode/tree/master/2747-count-zero-request-servers) |
@@ -575,6 +577,7 @@ leetcode-solutions
 | [0334-increasing-triplet-subsequence](https://github.com/MananAmbaliya/LeetCode/tree/master/0334-increasing-triplet-subsequence) |
 | [0678-valid-parenthesis-string](https://github.com/MananAmabaliya/LeetCode/tree/master/0678-valid-parenthesis-string) |
 | [0860-lemonade-change](https://github.com/MananAmbaliya/LeetCode/tree/master/0860-lemonade-change) |
+| [1798-maximum-number-of-consecutive-values-you-can-make](https://github.com/MananAmbaliya/LeetCode/tree/master/1798-maximum-number-of-consecutive-values-you-can-make) |
 | [1927-sum-game](https://github.com/MananAmabaliya/LeetCode/tree/master/1927-sum-game) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/MananAmabaliya/LeetCode/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2706-buy-two-chocolates](https://github.com/MananAmabaliya/LeetCode/tree/master/2706-buy-two-chocolates) |
